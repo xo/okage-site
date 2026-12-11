@@ -28,8 +28,10 @@ and `path` are under the BSD-3-Clause license of tiny-skia. See
 
 ## Questions and problems
 
-- Report a problem in the
-  [issues of okage](https://github.com/xo/okage/issues).
+- Report a problem of okage in the
+  [discussions of okage](https://github.com/xo/okage/discussions).
+- Report a problem of this site in the
+  [discussions of okage-site](https://github.com/xo/okage-site/discussions).
 - Ask a question on the [Discord of xo](https://discord.gg/WDWAgXwJqN).
 - The source of this site is at
   [github.com/xo/okage-site](https://github.com/xo/okage-site).

@@ -46,7 +46,9 @@ this repository reads [AGENTS.md](AGENTS.md) first.
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Report a problem of okage in the
-[issues of okage](https://github.com/xo/okage/issues).
+[discussions of okage](https://github.com/xo/okage/discussions), and a
+problem of this site in the
+[discussions of okage-site](https://github.com/xo/okage-site/discussions).
 
 ## License
 

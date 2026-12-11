@@ -27,7 +27,6 @@ export default defineConfig({
         { tag: "meta", attrs: { name: "theme-color", content: "#0d1b2a" } },
       ],
       social: [{ icon: "github", label: "GitHub", href: "https://github.com/xo/okage" }],
-      editLink: { baseUrl: "https://github.com/xo/okage-site/edit/main/" },
       customCss: ["./src/styles/site.css"],
       // The Go code has the colors of the style onedark of transit. The other
       // code blocks take the same theme of Shiki, so every block looks the

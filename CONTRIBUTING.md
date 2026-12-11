@@ -3,6 +3,10 @@
 This file says how to set up the repository and how to check a change.
 [AGENTS.md](AGENTS.md) holds the rules, and they hold for a person too.
 
+The repository takes no issues and no pull requests. To report a problem
+or to suggest a change, start a discussion in the
+[discussions of okage-site](https://github.com/xo/okage-site/discussions).
+
 ## Set up
 
 You need Node.js 22.23.4 or later, pnpm 12.26.0 and Go 1.27.3 or later.
@@ -26,8 +30,7 @@ bash scripts/precommit.sh
 ```
 
 The last line says `PASS` or names each step that failed. The workflow of
-`.github/workflows/site.yml` runs the same check for each push and pull
-request.
+`.github/workflows/site.yml` runs the same check for each push.
 
 ## Agent skills
 
