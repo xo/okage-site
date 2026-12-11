@@ -8,5 +8,5 @@ workflow `.github/workflows/site.yml` runs the local check on each push to
 Pages is "GitHub Actions", and `public/CNAME` holds the domain
 `okage.xoxo.sh`. chromedp-site publishes the same way.
 
-GitHub Pages cannot send the headers of items 3, 4 and 6 of
+GitHub Pages cannot send the headers of items 3 and 6 of
 [docs/DEPLOY.md](../DEPLOY.md). A proxy in front of it can add them later.

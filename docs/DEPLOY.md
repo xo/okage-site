@@ -36,8 +36,8 @@ a search engine does not index a copy of the site.
 
 The static server of `okage.xoxo.sh` must do these things. Each one is a
 setting of the server, because a static build cannot send a header. GitHub
-Pages does items 1, 5 and 7, and it sends `text/markdown` for item 2. It
-cannot send the headers of items 3, 4 and 6. The `link rel="alternate"` of
+Pages does items 1, 2, 4, 5 and 7. It cannot send the headers of items 3
+and 6. The `link rel="alternate"` of
 each page and the canonical address of each page do the work of item 3 for
 now. A server or a proxy in front of GitHub Pages can add the rest.
 
