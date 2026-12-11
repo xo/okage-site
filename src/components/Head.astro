@@ -1,0 +1,122 @@
+---
+// Starlight's head, with what the site adds for search engines, link
+// previews and agents (D6):
+//
+// - the link to the Markdown twin of the page,
+// - the social image of the page, which cmd/render draws with okage,
+// - structured data: SoftwareSourceCode on the home page, and TechArticle
+//   with a BreadcrumbList on the other pages,
+// - the copy button of the code blocks of Go, and the Lottie player of the
+//   animations.
+//
+// Starlight already writes the title, the description, the canonical
+// address, og:title, og:description, og:url and twitter:card.
+import Default from "@astrojs/starlight/components/Head.astro";
+import { okageVersion } from "../lib/directives.mjs";
+
+const route = Astro.locals.starlightRoute;
+// The home page has the id "" or "index", by the version of Starlight.
+const id: string = route.entry.id || "index";
+const data = route.entry.data;
+const site = Astro.site ?? new URL("https://okage.xoxo.sh");
+const page = new URL(id === "index" ? "/" : `/${id}/`, site).href;
+const twin = `/${id}.md`;
+const image = new URL(`/og/${id}.png`, site).href;
+const imageAlt = `The okage logo and the title of the page: ${data.title}`;
+
+const groups: Record<string, string> = {
+  start: "Get started",
+  guides: "Guides",
+  gallery: "Gallery",
+  reference: "Reference",
+  project: "Project",
+};
+
+const project = {
+  "@type": "SoftwareSourceCode",
+  "@id": new URL("/#okage", site).href,
+  name: "okage",
+  description:
+    "A pure Go port of tiny-skia and resvg: 2D graphics, SVG rendering, Lottie animations, text and math layout, and PDF files, with no cgo.",
+  url: new URL("/", site).href,
+  codeRepository: "https://github.com/xo/okage",
+  programmingLanguage: { "@type": "ComputerLanguage", name: "Go", url: "https://go.dev" },
+  runtimePlatform: "Go 1.27",
+  version: okageVersion(),
+  license: "https://github.com/xo/okage/blob/main/LICENSE",
+  image: new URL("/okage.png", site).href,
+  sameAs: ["https://github.com/xo/okage", "https://pkg.go.dev/github.com/xo/okage"],
+  isBasedOn: [
+    "https://github.com/linebender/tiny-skia",
+    "https://github.com/linebender/resvg",
+    "https://github.com/linebender/velato",
+    "https://github.com/LaurenzV/krilla",
+  ],
+};
+
+let graph: object[];
+if (id === "index") {
+  graph = [
+    project,
+    {
+      "@type": "WebSite",
+      "@id": new URL("/#site", site).href,
+      name: "okage",
+      url: new URL("/", site).href,
+      about: { "@id": project["@id"] },
+    },
+  ];
+} else {
+  // A group of the sidebar has no page of its own, so the trail is the
+  // home page and this page.
+  const crumbs = [
+    { name: "okage", item: new URL("/", site).href },
+    {
+      name: groups[id.split("/")[0]] ? `${groups[id.split("/")[0]]}: ${data.title}` : data.title,
+      item: page,
+    },
+  ];
+  graph = [
+    {
+      "@type": "TechArticle",
+      headline: data.title,
+      description: data.description,
+      url: page,
+      image,
+      inLanguage: "en",
+      about: { "@id": project["@id"] },
+      isPartOf: { "@id": new URL("/#site", site).href },
+      ...(route.lastUpdated ? { dateModified: route.lastUpdated.toISOString() } : {}),
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: crumbs.map((c, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        name: c.name,
+        item: c.item,
+      })),
+    },
+  ];
+}
+const jsonLD = JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replaceAll(
+  "<",
+  "\\u003c"
+);
+---
+
+<Default>
+  <slot />
+</Default>
+<link rel="alternate" type="text/markdown" href={twin} title="This page as Markdown" />
+<meta property="og:image" content={image} />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content={imageAlt} />
+<meta name="twitter:image" content={image} />
+<meta name="twitter:image:alt" content={imageAlt} />
+<script is:inline type="application/ld+json" set:html={jsonLD} />
+<script>
+  import "../scripts/code.ts";
+  import "../scripts/lottie.ts";
+</script>

@@ -1,0 +1,176 @@
+{
+  "okage": "v0.26.1",
+  "width": 300,
+  "items": [
+    {
+      "test": "filters/feTurbulence/type=fractalNoise",
+      "title": "Fractal noise from feTurbulence",
+      "feature": "filters",
+      "slug": "filters-feturbulence-type-fractalnoise",
+      "width": 300,
+      "height": 300,
+      "differ": 0,
+      "pixels": 90000
+    },
+    {
+      "test": "filters/feTurbulence/stitchTiles=stitch",
+      "title": "Turbulence with stitched tiles",
+      "feature": "filters",
+      "slug": "filters-feturbulence-stitchtiles-stitch",
+      "width": 300,
+      "height": 300,
+      "differ": 0,
+      "pixels": 90000
+    },
+    {
+      "test": "filters/feSpecularLighting/with-feSpotLight",
+      "title": "Specular lighting from a spot light",
+      "feature": "filters",
+      "slug": "filters-fespecularlighting-with-fespotlight",
+      "width": 300,
+      "height": 300,
+      "differ": 0,
+      "pixels": 90000
+    },
+    {
+      "test": "filters/feDiffuseLighting/multiple-light-sources",
+      "title": "Diffuse lighting from several lights",
+      "feature": "filters",
+      "slug": "filters-fediffuselighting-multiple-light-sources",
+      "width": 300,
+      "height": 300,
+      "differ": 0,
+      "pixels": 90000
+    },
+    {
+      "test": "filters/feDropShadow/with-offset",
+      "title": "A drop shadow with an offset",
+      "feature": "filters",
+      "slug": "filters-fedropshadow-with-offset",
+      "width": 300,
+      "height": 300,
+      "differ": 0,
+      "pixels": 90000
+    },
+    {
+      "test": "filters/feDisplacementMap/simple-case",
+      "title": "A displacement map",
+      "feature": "filters",
+      "slug": "filters-fedisplacementmap-simple-case",
+      "width": 300,
+      "height": 300,
+      "differ": 0,
+      "pixels": 90000
+    },
+    {
+      "test": "filters/feMorphology/operator=dilate",
+      "title": "Dilation with feMorphology",
+      "feature": "filters",
+      "slug": "filters-femorphology-operator-dilate",
+      "width": 300,
+      "height": 300,
+      "differ": 0,
+      "pixels": 90000
+    },
+    {
+      "test": "painting/mix-blend-mode/hue",
+      "title": "The blend mode hue",
+      "feature": "painting",
+      "slug": "painting-mix-blend-mode-hue",
+      "width": 300,
+      "height": 300,
+      "differ": 0,
+      "pixels": 90000
+    },
+    {
+      "test": "painting/marker/marker-on-polyline",
+      "title": "Markers on a polyline",
+      "feature": "painting",
+      "slug": "painting-marker-marker-on-polyline",
+      "width": 300,
+      "height": 300,
+      "differ": 0,
+      "pixels": 90000
+    },
+    {
+      "test": "painting/stroke-linejoin/miter-clip",
+      "title": "The line join miter-clip",
+      "feature": "painting",
+      "slug": "painting-stroke-linejoin-miter-clip",
+      "width": 300,
+      "height": 300,
+      "differ": 0,
+      "pixels": 90000
+    },
+    {
+      "test": "paint-servers/linearGradient/hsla-color",
+      "title": "A linear gradient with HSLA colors",
+      "feature": "paint servers",
+      "slug": "paint-servers-lineargradient-hsla-color",
+      "width": 300,
+      "height": 300,
+      "differ": 0,
+      "pixels": 90000
+    },
+    {
+      "test": "paint-servers/radialGradient/fr=0.5",
+      "title": "A radial gradient with a focal radius",
+      "feature": "paint servers",
+      "slug": "paint-servers-radialgradient-fr-0-5",
+      "width": 300,
+      "height": 300,
+      "differ": 0,
+      "pixels": 90000
+    },
+    {
+      "test": "masking/mask/color-interpolation=linearRGB",
+      "title": "A mask in linear RGB",
+      "feature": "masking",
+      "slug": "masking-mask-color-interpolation-linearrgb",
+      "width": 300,
+      "height": 300,
+      "differ": 0,
+      "pixels": 90000
+    },
+    {
+      "test": "text/textPath/complex",
+      "title": "Text on a path",
+      "feature": "text",
+      "slug": "text-textpath-complex",
+      "width": 300,
+      "height": 300,
+      "differ": 0,
+      "pixels": 90000
+    },
+    {
+      "test": "text/color-font/colrv1",
+      "title": "A COLRv1 color font",
+      "feature": "text",
+      "slug": "text-color-font-colrv1",
+      "width": 300,
+      "height": 300,
+      "differ": 0,
+      "pixels": 90000
+    },
+    {
+      "test": "text/writing-mode/japanese-with-tb",
+      "title": "Japanese in vertical writing mode",
+      "feature": "text",
+      "slug": "text-writing-mode-japanese-with-tb",
+      "width": 300,
+      "height": 300,
+      "differ": 0,
+      "pixels": 90000
+    },
+    {
+      "test": "text/unicode-bidi/bidi-override",
+      "title": "Bidirectional text with an override",
+      "feature": "text",
+      "slug": "text-unicode-bidi-bidi-override",
+      "width": 300,
+      "height": 300,
+      "differ": 0,
+      "pixels": 90000
+    }
+  ]
+}

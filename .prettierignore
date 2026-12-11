@@ -1,0 +1,11 @@
+dist/
+.astro/
+node_modules/
+pnpm-lock.yaml
+public/
+.agents/
+.claude/
+src/content/docs/
+src/data/generated/
+src/assets/
+examples/

@@ -1,0 +1,10 @@
+github.com/xo/okage v0.26.1 h1:sWrKuAvAViCgY0Gvy8WoG3LTMjtg9NWj5HbBlZCyVvw=
+github.com/xo/okage v0.26.1/go.mod h1:pte/3aqjk2ElZwxYex0erXC3kT2tqxOwWuIHA8fhKOM=
+github.com/xo/transit v0.8.2 h1:7p1raQaFNAYVQ/JUswqWoiboOWCRr4mjZuUatPw6HUw=
+github.com/xo/transit v0.8.2/go.mod h1:ueke4BlW4h4kIbUEgQbZZSDLxKYSWWIMxXIjprpdT/8=
+github.com/xo/transit/grammars/go v0.8.2 h1:XR9+FNnowHlUBGmmtfBpoxiHZuFBc/oxhRE+nVhjiAg=
+github.com/xo/transit/grammars/go v0.8.2/go.mod h1:eDwVpe1J0ACKWjbZwtndbFXBGYW0CCy6xcRCFjP6tZI=
+github.com/xo/transit/styles v0.8.2 h1:FtPhmEquU6PzkWa4FMQoFY9SpqU3FYnGCFbuS8NKeEM=
+github.com/xo/transit/styles v0.8.2/go.mod h1:VSvOlIHSFF048RVnU7zEGYO5TbgPt4d4IwGYqTa0C6g=
+golang.org/x/image v0.47.0 h1:za/8gVz++PPZqmZJBNSISICN5Rrj5zixP/8K++fgmqo=
+golang.org/x/image v0.47.0/go.mod h1:IkN5o4A7vq55vXN8FWjjnhg9Rs2GOtffqsSi9mWAKYE=

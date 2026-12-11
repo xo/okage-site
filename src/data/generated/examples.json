@@ -1,0 +1,76 @@
+{
+  "okage": "v0.26.1",
+  "examples": {
+    "lottie": {
+      "inputs": [
+        "fire.json"
+      ],
+      "outputs": [
+        {
+          "name": "strip.png",
+          "bytes": 248749,
+          "width": 8320,
+          "height": 128
+        }
+      ],
+      "stdout": "65 frames at 60 frames per second\n"
+    },
+    "math": {
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "math.png",
+          "bytes": 8418,
+          "width": 735,
+          "height": 137
+        }
+      ]
+    },
+    "shapes": {
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "shapes.png",
+          "bytes": 20254,
+          "width": 480,
+          "height": 240
+        }
+      ]
+    },
+    "svg-to-pdf": {
+      "inputs": [
+        "input.svg"
+      ],
+      "outputs": [
+        {
+          "name": "output.pdf",
+          "bytes": 107748
+        }
+      ]
+    },
+    "svg-to-png": {
+      "inputs": [
+        "input.svg"
+      ],
+      "outputs": [
+        {
+          "name": "output.png",
+          "bytes": 37543,
+          "width": 640,
+          "height": 400
+        }
+      ]
+    },
+    "text": {
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "text.png",
+          "bytes": 5386,
+          "width": 560,
+          "height": 96
+        }
+      ]
+    }
+  }
+}
