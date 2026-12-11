@@ -1,9 +1,16 @@
 # Deploy
 
 The site is the folder `dist/` that `pnpm run build` makes. It is plain
-files, and any static server serves it. The infrastructure of `xoxo.sh`
-serves it at `https://okage.xoxo.sh` (D9). Another session sets that up, in
-the repository `xoxo/infra`.
+files, and any static server serves it. GitHub Pages serves it at
+`https://okage.xoxo.sh` (D9, D11). The workflow
+`.github/workflows/site.yml` builds the site on each push to `main`, and then
+publishes `dist/` to GitHub Pages. `public/CNAME` holds the domain.
+
+The settings of GitHub Pages for the repository are these:
+
+1. The source is "GitHub Actions".
+2. The custom domain is `okage.xoxo.sh`, with "Enforce HTTPS" on.
+3. The DNS of `xoxo.sh` has a `CNAME` record from `okage` to `xo.github.io`.
 
 ## The build
 
@@ -28,7 +35,11 @@ a search engine does not index a copy of the site.
 ## What the server must do
 
 The static server of `okage.xoxo.sh` must do these things. Each one is a
-setting of the server, because a static build cannot send a header.
+setting of the server, because a static build cannot send a header. GitHub
+Pages does items 1, 5 and 7, and it sends `text/markdown` for item 2. It
+cannot send the headers of items 3, 4 and 6. The `link rel="alternate"` of
+each page and the canonical address of each page do the work of item 3 for
+now. A server or a proxy in front of GitHub Pages can add the rest.
 
 1. Serve `https` only, and send each `http` request to `https` with a
    permanent redirect.

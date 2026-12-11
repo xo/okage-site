@@ -23,3 +23,4 @@ A new decision gets the next number and a file of its own, named
 | [D8](D008-okage-draws-every-image-of-the-site.md)                      | okage draws every image of the site                     | Proposed |
 | [D9](D009-the-site-is-at-https-okage-xoxo-sh.md)                       | The site is at https://okage.xoxo.sh                    | Decided  |
 | [D10](D010-the-lottie-example-plays-the-lottie-file-in-the-browser.md) | The Lottie example plays the Lottie file in the browser | Decided  |
+| [D11](D011-github-pages-serves-the-site.md)                            | GitHub Pages serves the site                            | Decided  |

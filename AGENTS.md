@@ -120,4 +120,4 @@ packages, `./cmd/...`, `./internal/...` and `./examples/...`, and never
 | `xo/okage`               | the module that the site documents. `go.mod` pins its release      |
 | `xo/transit`             | the Go grammar and the style `onedark` that color the Go code (D7) |
 | `chromedp/chromedp-site` | the site that this one follows (D1)                                |
-| `xoxo/infra`             | the infrastructure that serves the site (D9)                       |
+| GitHub Pages             | serves the site from the workflow `site.yml` (D11)                 |
