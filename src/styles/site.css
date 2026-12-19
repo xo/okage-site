@@ -1,7 +1,9 @@
 /* The colors of the site. The accent is the green of the okage logo, and
-   the orange of the logo marks what okage drew. */
+   the orange of the logo marks what okage drew. The content is 50rem wide
+   and the table of contents is 14rem wide, as on the other xo sites. */
 :root {
-  --sl-content-width: 52rem;
+  --sl-content-width: 50rem;
+  --ok-toc-width: 14rem;
   --sl-color-accent-low: #0f2e24;
   --sl-color-accent: #4ebb90;
   --sl-color-accent-high: #c9f0df;
@@ -101,14 +103,36 @@
   height: 2.25rem;
 }
 
-/* A page with no table of contents, which is only the home page, keeps the
-   columns of the other pages, so that its content and the search box do not
-   move between pages. On a page with a table of contents, Starlight narrows
-   the main pane by the width of the sidebar at the right, and puts the
-   content at the right of that pane. These rules do the same with no
-   sidebar, and leave its place empty. --__toc-width is a variable of the
-   header of Starlight, which it sets to 0 on a page with no table of
-   contents. */
+/* The logo of the home page. On a phone, it is at most 15rem wide, so the
+   tagline and the buttons show without a scroll. */
+.hero > img {
+  width: min(75%, 15rem);
+}
+
+/* On a wider screen, the logo stays above the text, in one column, and
+   lines up with the text at the left. */
+@media (min-width: 50rem) {
+  .hero {
+    grid-template-columns: 100%;
+    gap: 1.5rem;
+    padding-block: 2rem 1.5rem;
+  }
+
+  .hero > img {
+    order: 0;
+    width: min(100%, 18rem);
+    margin-inline: 0 auto;
+  }
+}
+
+/* The columns of a page. The table of contents at the right is
+   --ok-toc-width wide, and the content is in the middle of the space
+   between the two sidebars. A page with no table of contents, such as the
+   home page, keeps the same columns and leaves the place of the table
+   empty. The content and the search box then stay in place between pages.
+   --__toc-width and --__main-column-fr are variables of the header of
+   Starlight. It places the search box at the left edge of the content with
+   them. */
 @media (min-width: 50rem) {
   :root:not([data-has-toc]) {
     --__toc-width: initial;
@@ -116,11 +140,27 @@
 }
 
 @media (min-width: 72rem) {
-  :root[data-has-sidebar]:not([data-has-toc]) .main-pane {
-    --sl-content-margin-inline: auto 0;
-    width: min(
-      calc(100% - var(--sl-sidebar-width)),
-      calc(var(--sl-content-width) + (100% - var(--sl-content-width) - var(--sl-sidebar-width)) / 2)
+  .right-sidebar-container {
+    width: var(--ok-toc-width);
+  }
+
+  .right-sidebar-panel .sl-container {
+    width: calc(var(--ok-toc-width) - 2 * var(--sl-sidebar-pad-x));
+    max-width: none;
+  }
+
+  :root[data-has-sidebar] .main-pane {
+    --sl-content-margin-inline: auto;
+    width: calc(100% - var(--ok-toc-width));
+  }
+
+  .header {
+    --__main-column-fr: calc(
+      (
+          100% + var(--__sidebar-pad, 0rem) - var(--ok-toc-width) -
+            var(--sl-content-inline-start, 0rem) - var(--sl-content-width)
+        ) /
+        2
     );
   }
 }

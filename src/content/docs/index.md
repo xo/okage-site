@@ -1,7 +1,6 @@
 ---
 title: "okage: 2D graphics, SVG, Lottie and PDF in pure Go"
 description: okage draws 2D graphics in pure Go, with no cgo. It renders SVG to PNG, draws Lottie animations, lays out text and TeX math, and writes PDF files.
-template: splash
 hero:
   title: 2D graphics in pure Go
   tagline: okage renders SVG files, draws Lottie animations, lays out text and TeX math, and writes PDF files. It needs the Go toolchain and nothing else. No cgo, no C library, no WebAssembly runtime.
